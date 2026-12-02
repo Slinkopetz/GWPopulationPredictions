@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as follows."
+title: "GWPopulationPredictions"
+authors:
+  - family-names: "Schrake"
+    given-names: "Per-Ingmar Laurens"
+version: 1.0.0
+date-released: 2026-12-02
